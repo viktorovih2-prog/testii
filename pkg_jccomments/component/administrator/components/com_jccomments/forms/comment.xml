@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="details">
+
+        <field
+            name="id"
+            type="hidden"
+        />
+
+        <field
+            name="article_id"
+            type="number"
+            label="COM_JCCOMMENTS_ARTICLE_ID"
+            required="true"
+        />
+
+        <field
+            name="catid"
+            type="number"
+            label="COM_JCCOMMENTS_CATEGORY_ID"
+        />
+
+        <field
+            name="parent_id"
+            type="number"
+            label="COM_JCCOMMENTS_PARENT_ID"
+        />
+
+        <field
+            name="name"
+            type="text"
+            label="COM_JCCOMMENTS_AUTHOR"
+            required="true"
+        />
+
+        <field
+            name="email"
+            type="email"
+            label="COM_JCCOMMENTS_EMAIL"
+        />
+
+        <field
+            name="comment"
+            type="textarea"
+            label="COM_JCCOMMENTS_COMMENT"
+            required="true"
+            rows="10"
+        />
+
+        <field
+            name="state"
+            type="list"
+            label="JSTATUS"
+            default="0">
+            <option value="1">JPUBLISHED</option>
+            <option value="0">JUNPUBLISHED</option>
+        </field>
+
+    </fieldset>
+</form>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" method="upgrade">
+    <name>PKG_JCCOMMENTS</name>
+    <packagename>jccomments</packagename>
+    <version>1.2.1</version>
+    <creationDate>2026-04-27</creationDate>
+    <author>Владимир О.</author>
+    <description>PKG_JCCOMMENTS_DESC</description>
+
+    <files>
+        <file type="component" id="com_jccomments">component</file>
+        <file type="plugin" id="jccomments" group="content">plugin</file>
+    </files>
+</extension>

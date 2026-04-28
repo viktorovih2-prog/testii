@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <fieldset name="component" label="COM_JCCOMMENTS_CONFIG_FIELDSET_LABEL">
+
+        <field
+            name="moderation"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_MODERATION_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="allow_guests"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_ALLOW_GUESTS_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="categories_mode"
+            type="list"
+            label="COM_JCCOMMENTS_CONFIG_CATEGORIES_MODE_LABEL"
+            default="all">
+            <option value="all">COM_JCCOMMENTS_MODE_ALL</option>
+            <option value="include">COM_JCCOMMENTS_MODE_INCLUDE</option>
+            <option value="exclude">COM_JCCOMMENTS_MODE_EXCLUDE</option>
+        </field>
+
+        <field
+            name="categories"
+            type="category"
+            extension="com_content"
+            multiple="true"
+            label="COM_JCCOMMENTS_CONFIG_CATEGORIES_LABEL"
+        />
+
+        <field
+            name="articles_mode"
+            type="list"
+            label="COM_JCCOMMENTS_CONFIG_ARTICLES_MODE_LABEL"
+            default="all">
+            <option value="all">COM_JCCOMMENTS_MODE_ALL</option>
+            <option value="include">COM_JCCOMMENTS_MODE_INCLUDE</option>
+            <option value="exclude">COM_JCCOMMENTS_MODE_EXCLUDE</option>
+        </field>
+
+        <field
+            name="articles"
+            type="textarea"
+            label="COM_JCCOMMENTS_CONFIG_ARTICLES_LABEL"
+            description="COM_JCCOMMENTS_CONFIG_ARTICLES_DESC"
+            rows="5"
+            cols="40"
+        />
+
+    </fieldset>
+
+    <fieldset name="notifications" label="COM_JCCOMMENTS_CONFIG_NOTIFICATIONS_FIELDSET_LABEL">
+
+        <field
+            name="notify_admin"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_NOTIFY_ADMIN_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="notify_emails"
+            type="textarea"
+            label="COM_JCCOMMENTS_CONFIG_NOTIFY_EMAILS_LABEL"
+            description="COM_JCCOMMENTS_CONFIG_NOTIFY_EMAILS_DESC"
+            rows="4"
+            cols="40"
+        />
+
+    </fieldset>
+
+    <fieldset name="antispam" label="COM_JCCOMMENTS_CONFIG_ANTISPAM_FIELDSET_LABEL">
+
+        <field
+            name="rate_limit_count"
+            type="number"
+            label="COM_JCCOMMENTS_CONFIG_RATE_LIMIT_COUNT_LABEL"
+            default="3"
+            min="1"
+        />
+
+        <field
+            name="rate_limit_seconds"
+            type="number"
+            label="COM_JCCOMMENTS_CONFIG_RATE_LIMIT_SECONDS_LABEL"
+            default="300"
+            min="30"
+        />
+
+    </fieldset>
+
+    <fieldset name="display" label="COM_JCCOMMENTS_CONFIG_DISPLAY_FIELDSET_LABEL">
+
+        <field
+            name="comments_per_page"
+            type="number"
+            label="COM_JCCOMMENTS_CONFIG_COMMENTS_PER_PAGE_LABEL"
+            default="10"
+            min="1"
+        />
+
+        <field
+            name="enable_ajax"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_ENABLE_AJAX_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="enable_replies"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_ENABLE_REPLIES_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="layout"
+            type="text"
+            label="COM_JCCOMMENTS_CONFIG_LAYOUT_LABEL"
+            description="COM_JCCOMMENTS_CONFIG_LAYOUT_DESC"
+            default="default"
+        />
+
+    </fieldset>
+
+    <fieldset name="gdpr" label="COM_JCCOMMENTS_CONFIG_GDPR_FIELDSET_LABEL">
+
+        <field
+            name="store_email"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_STORE_EMAIL_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="store_ip_hash"
+            type="radio"
+            label="COM_JCCOMMENTS_CONFIG_STORE_IP_HASH_LABEL"
+            default="1"
+            layout="joomla.form.field.radio.switcher">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+    </fieldset>
+</config>
